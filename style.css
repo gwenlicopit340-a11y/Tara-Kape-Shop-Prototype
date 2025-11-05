@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0; 
+  text-decoration: none;
+}
+
+
+body {
+  background-color: #eee;
+}
+
+
+nav {
+  width: 100%;
+  height: 75px;
+  background-color: #FFD700;
+  image-size: 300px;
+}
+
+ul {
+ margin-left: 60px;
+}
+
+ul li {
+  list-style: none;
+  display: inline-block;
+  float: left;
+  line-height: 75px;
+}
+
+ul li a {
+  display: block;
+  font-size: 14px;
+  font-family: Times New Roman;
+  color: #1e1e1e;
+  padding: 0 20px;
+}
+
+ul li a:hover {
+  color: red;
+}
+
+body{
+  background-image: url('img/coffee.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+h1{
+  color: white;
+  outline-color: black;
+  font-family: Cooper black;
+}
+
+.logo {
+ weight:40px;
+ height:50px;
+ display: inline-block;
+ float:left;
+ padding-top:17px;
+ padding-left:10px;
+ margin-right:-10;
+}
+
+ 
+p{
+ color: black;
+}
+
+h2{
+  font-size: 30px;
+  font-family: Times New Roman Bold;
+}
+
+h3 {
+  font-size: 25px;
+  color: blue;
+}
+
+form p{
+  font-family: Cooper Black;
+  color: black;
+}
+
+.registration-form input {
+  font-size: 16px;
+  padding: 10px 10px;
+  width: 15%;
+  border: 0;
+  border-radius: 5px;
+  outline: none;
+}
+
+.registration-form button {
+  font-size: 15px;
+  margin: 5px 0;
+  padding: 5px 5px;
+  width: 5%;
+}
+
+.registration-form button:hover {
+  color: red;
+}
+
+.form-decor {
+  width: 250px;
+  height: auto;
+  margin-left: 20px;
+  margin-top: -150px;
+}

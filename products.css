@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0; 
+  text-decoration: none;
+}
+
+
+body {
+  background-color: #eee;
+}
+
+
+nav {
+  width: 100%;
+  height: 75px;
+  background-color: #FFD700;
+  image-size: 300px;
+}
+
+ul {
+ margin-left: 60px;
+}
+
+ul li {
+  list-style: none;
+  display: inline-block;
+  float: left;
+  line-height: 75px;
+}
+
+ul li a {
+  display: block;
+  font-size: 14px;
+  font-family: Times New Roman;
+  color: #1e1e1e;
+  padding: 0 20px;
+}
+
+ul li a:hover {
+  color: red;
+}
+
+body{
+  background-image: url('img/coffee.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+h1{
+  background-color: white;
+  color: black;
+  font-family: Lucida Writing;
+}
+
+.product-title {
+  text-align: center;
+  display: center;
+  border-radius: 8px;
+}
+
+.logo {
+ weight:40px;
+ height:50px;
+ display: inline-block;
+ float:left;
+ padding-top:17px;
+ padding-left:10px;
+ margin-right:-10;
+}
+
+.product-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px; 
+  flex-wrap: wrap; 
+  margin-top: 40px;
+ list-style: none;
+}
+
+.product-card {
+  background-color: white;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  width: 200px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+}
+
+.product-img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.product-name {
+  font-weight: bold;
+  margin-top: 10px;
+  color: #4b2e05;
+}
+
+.product-price {
+  color: #b5651d;
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+@media (max-width: 768px) {
+  .product-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .product-card {
+    width: 80%; 
+  }
+}

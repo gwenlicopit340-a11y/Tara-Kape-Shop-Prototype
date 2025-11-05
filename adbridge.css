@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0; 
+  text-decoration: none;
+}
+
+nav {
+  width: 100%;
+  height: 75px;
+  background-color: #FFD700;
+  image-size: 300px;
+}
+
+h1 {
+  color: white;
+}
+
+ul {
+ margin-left: 60px;
+}
+
+ul li {
+  list-style: none;
+  display: inline-block;
+  float: left;
+  line-height: 75px;
+}
+
+ul li a {
+  display: block;
+  font-size: 14px;
+  font-family: Times New Roman;
+  color: #1e1e1e;
+  padding: 0 20px;
+}
+
+ul li a:hover {
+  color: red;
+}
+
+body{
+  background-image: url('adbridge/dark.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.logo {
+ weight:75px;
+ height:75px;
+ display: inline-block;
+ float:left;
+ padding-top:15px;
+ padding-bottom: 5px;
+ padding-left:10px;
+ margin-right:-10;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+form.example {
+   display: flex;               
+  justify-content: center;     
+  align-items: center;     
+  gap: 10px;                  
+  width: 100%;
+  margin-top: 30px;           
+}
+
+form.example input[type=text] {
+  padding: 10px;
+  font-size: 17px;
+  border: 1px solid grey;
+  float: left;
+  width: 50%;
+  background: #f1f1f1;
+}
+
+
+form.example button {
+  float: left;
+  width: 20%;
+  padding: 10px;
+  background: #2196F3;
+  color: white;
+  font-size: 17px;
+  border: 1px solid grey;
+  border-left: 50px 
+  cursor: pointer;
+}
+
+form.example button:hover {
+  background: #0b7dda;
+}
+
+
+form.example::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.msme-section {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.msme-section h2 {
+  background-color: yellowgreen;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 10px;
+  color: black;
+}
+
+.msme-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.msme-logos img {
+  width: 120px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease-in-out;
+}
+
+.msme-logos img:hover {
+  transform: scale(1.05);
+}

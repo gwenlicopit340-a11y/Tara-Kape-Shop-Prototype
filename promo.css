@@ -1,0 +1,58 @@
+body{
+  background-image: url('img/coffee.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+header {
+  font-size: 30px;
+  font-family: Times New Roman Bold;
+  color: white;
+  align-content: center;
+  font-weight: bold;
+}
+
+h1 {
+ color: black;
+ font-family: Times New Roman Bold;
+}
+
+.promo-container {
+  display: flex;
+  justify-content: center;
+}
+
+
+.promo-code {
+  width: 450px;
+  height: auto;
+}
+
+.back-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+}
+
+.back-btn button {
+  background-color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  padding: 10px 10px;
+}
+
+.back-btn a {
+  background-color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  text-decoration: none; 
+  text-align: center;
+}
+
+.back-btn button:hover {
+  background-color: red;
+}
